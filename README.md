@@ -12,7 +12,7 @@ https://github.com/am2222/re-patches-dist/releases/latest/download/patches-bundl
 
 Universal Patch Manager also accepts the repository URL itself: https://github.com/am2222/re-patches-dist
 
-## Direct downloads (latest release, currently v1.0.13)
+## Direct downloads (latest release, currently v1.0.14)
 
 - Bundle: https://github.com/am2222/re-patches-dist/releases/latest/download/patches.rvp
 - Descriptor: https://github.com/am2222/re-patches-dist/releases/latest/download/patches-bundle.json
